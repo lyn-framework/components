@@ -18,7 +18,8 @@
             "file": "components/Data/DataTable/component/DataTable.lyn",
             "demo": "components/Data/DataTable/demo/Demo.lyn",
             "docs": "components/Data/DataTable/docs/README.md",
-            "faq": "components/Data/DataTable/faq/FAQ.md"
+            "faq": "components/Data/DataTable/faq/FAQ.md",
+            "image": "components/Data/DataTable/preview/preview.svg"
         },
         {
             "name": "VirtualList",
@@ -35,7 +36,8 @@
             "file": "components/Data/VirtualList/component/VirtualList.lyn",
             "demo": "components/Data/VirtualList/demo/Demo.lyn",
             "docs": "components/Data/VirtualList/docs/README.md",
-            "faq": "components/Data/VirtualList/faq/FAQ.md"
+            "faq": "components/Data/VirtualList/faq/FAQ.md",
+            "image": "components/Data/VirtualList/preview/preview.svg"
         },
         {
             "name": "Pagination",
@@ -52,7 +54,8 @@
             "file": "components/Navigation/Pagination/component/Pagination.lyn",
             "demo": "components/Navigation/Pagination/demo/Demo.lyn",
             "docs": "components/Navigation/Pagination/docs/README.md",
-            "faq": "components/Navigation/Pagination/faq/FAQ.md"
+            "faq": "components/Navigation/Pagination/faq/FAQ.md",
+            "image": "components/Navigation/Pagination/preview/preview.svg"
         },
         {
             "name": "CrudPanel",
@@ -69,7 +72,8 @@
             "file": "components/CRUD/CrudPanel/component/CrudPanel.lyn",
             "demo": "components/CRUD/CrudPanel/demo/Demo.lyn",
             "docs": "components/CRUD/CrudPanel/docs/README.md",
-            "faq": "components/CRUD/CrudPanel/faq/FAQ.md"
+            "faq": "components/CRUD/CrudPanel/faq/FAQ.md",
+            "image": "components/CRUD/CrudPanel/preview/preview.svg"
         }
     ]
 }
