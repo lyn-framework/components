@@ -1,0 +1,20 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Lyn\Components\Data\VirtualList;
+
+function Demo(): mixed
+{
+    $columns = [
+        ['key' => 'id', 'label' => 'ID'],
+        ['key' => 'title', 'label' => 'Title'],
+        ['key' => 'status', 'label' => 'Status'],
+    ];
+    $rows = array_map(
+        static fn (int $i): array => ['id' => $i, 'title' => "Record #{$i}", 'status' => $i % 2 === 0 ? 'active' : 'queued'],
+        range(1, 5000),
+    );
+
+    return <VirtualList rows={$rows} columns={$columns} rowHeight={40} height={420} />;
+}

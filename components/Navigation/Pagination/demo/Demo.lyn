@@ -1,0 +1,10 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Lyn\Components\Navigation\Pagination;
+
+function Demo(int $page = 1): mixed
+{
+    return <Pagination page={$page} lastPage={12} total={235} perPage={20} baseUrl="/items?page=" />;
+}

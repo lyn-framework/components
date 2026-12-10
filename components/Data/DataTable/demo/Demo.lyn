@@ -1,0 +1,22 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Lyn\Components\Data\DataTable;
+
+function Demo(): mixed
+{
+    $columns = [
+        ['key' => 'id', 'label' => 'ID'],
+        ['key' => 'name', 'label' => 'Product'],
+        ['key' => 'category', 'label' => 'Category'],
+        ['key' => 'price', 'label' => 'Price'],
+    ];
+    $rows = [
+        ['id' => 1, 'name' => 'Espresso Machine', 'category' => 'Kitchen', 'price' => 499],
+        ['id' => 2, 'name' => 'Pour Over Kettle', 'category' => 'Kitchen', 'price' => 79],
+        ['id' => 3, 'name' => 'Desk Lamp', 'category' => 'Office', 'price' => 45],
+    ];
+
+    return <DataTable title="Catalog" rows={$rows} columns={$columns} perPage={10} />;
+}

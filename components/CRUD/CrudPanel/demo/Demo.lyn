@@ -1,0 +1,19 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Lyn\Components\CRUD\CrudPanel;
+
+function Demo(): mixed
+{
+    $columns = [
+        ['key' => 'name', 'label' => 'Name', 'required' => true],
+        ['key' => 'role', 'label' => 'Role', 'required' => true],
+    ];
+    $rows = [
+        ['id' => 1, 'name' => 'Elena Santos', 'role' => 'Chair'],
+        ['id' => 2, 'name' => 'Marco Reyes', 'role' => 'Loan Officer'],
+    ];
+
+    return <CrudPanel title="Team Members" columns={$columns} initialRows={$rows} />;
+}
