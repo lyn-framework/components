@@ -6,7 +6,9 @@
             "name": "DataTable",
             "version": "1.0.0",
             "category": "Data",
-            "author": "lyn-framework",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lyn-framework",
+            "contributedAt": "2026-12-10",
             "description": "Advanced data table with live search, column sorting, row selection, per-page selector, and pagination.",
             "tags": [
                 "table",
@@ -25,7 +27,9 @@
             "name": "VirtualList",
             "version": "1.0.0",
             "category": "Data",
-            "author": "lyn-framework",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lyn-framework",
+            "contributedAt": "2026-12-10",
             "description": "High-performance virtualized list rendering only visible rows (+ overscan) for 10,000+ items.",
             "tags": [
                 "virtual",
@@ -43,7 +47,9 @@
             "name": "Pagination",
             "version": "1.0.0",
             "category": "Navigation",
-            "author": "lyn-framework",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lyn-framework",
+            "contributedAt": "2026-12-10",
             "description": "Windowed page navigation bar with ellipsis, Prev/Next, and item range summary.",
             "tags": [
                 "pagination",
@@ -61,7 +67,9 @@
             "name": "CrudPanel",
             "version": "1.0.0",
             "category": "CRUD",
-            "author": "lyn-framework",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lyn-framework",
+            "contributedAt": "2026-12-10",
             "description": "Interactive CRUD panel with search, pagination, inline Create/Edit form with validation, and Delete.",
             "tags": [
                 "crud",
